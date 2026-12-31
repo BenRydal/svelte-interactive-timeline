@@ -13,7 +13,7 @@
 		ZoomSelectionLayer,
 		type RenderLayer,
 		type RenderContext
-	} from '$lib';
+	} from '../lib/index.js';
 
 	// Create a store instance for the basic demo
 	const basicStore = createTimelineStore();
